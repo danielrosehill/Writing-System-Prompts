@@ -1,3 +1,5 @@
+> **Archived 2026-11-29.** These prompts were merged, deduplicated and maintained in the Claude Code plugin [Text-Transformations](https://github.com/danielrosehill/Text-Transformations). This repo is kept read-only for reference.
+
 # System Prompts For Writing & Communications Utilities
 
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-March%2025%2C%202025-blue)
